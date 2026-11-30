@@ -85,21 +85,21 @@ INSERT INTO simulados (id_simulado, titulo_simulado, rodada, data_aplicacao) VAL
 (3, 'Simulado Piloto 3 — Pré-ENADE Final',     3, '2026-11-24');
 
 INSERT INTO questoes (id_questao, eixo_tematico, nivel_dificuldade, enunciado_resumo, gabarito) VALUES
-(1,  'Banco de dados',                          'Médio',   'Modelagem dimensional de Kimball e definição do grão no DW BeeTech', 'B'),
-(2,  'Tecnologias para inteligência de negócio','Fácil',   'Operação OLAP Drill-down por Região, Estado e Município', 'C'),
-(3,  'Tecnologias para inteligência de negócio','Médio',   'Data Storytelling e necessidade de contexto comparativo', 'B'),
+(1,  'Banco de dados',                          'Médio',   'Modelagem dimensional de Kimball e definição do grão no DW BeeTech', 'D'),
+(2,  'Tecnologias para inteligência de negócio','Fácil',   'Operação OLAP Drill-down por Região, Estado e Município', 'A'),
+(3,  'Tecnologias para inteligência de negócio','Médio',   'Data Storytelling e necessidade de contexto comparativo', 'E'),
 (4,  'Governança de tecnologia da informação',  'Médio',   'Alinhamento estratégico e gestão de riscos na BeeTech', 'B'),
-(5,  'Gestão dos serviços de TI',               'Fácil',   'Framework ITIL para suporte e gestão de serviços', 'B'),
-(6,  'Gerência de projetos',                    'Fácil',   'Ciclo Sprint em metodologias ágeis (Scrum)', 'B'),
-(7,  'Segurança da informação',                 'Médio',   'LGPD, consentimento e anonimização de meliponicultores', 'B'),
-(8,  'Processos organizacionais',               'Médio',   'Mapeamento as-is antes da automação to-be da marcenaria', 'B'),
+(5,  'Gestão dos serviços de TI',               'Fácil',   'Framework ITIL para suporte e gestão de serviços', 'C'),
+(6,  'Gerência de projetos',                    'Fácil',   'Ciclo Sprint em metodologias ágeis (Scrum)', 'D'),
+(7,  'Segurança da informação',                 'Médio',   'LGPD, consentimento e anonimização de meliponicultores', 'A'),
+(8,  'Processos organizacionais',               'Médio',   'Mapeamento as-is antes da automação to-be da marcenaria', 'E'),
 (9,  'Sistemas de informações gerenciais',      'Fácil',   'Papel do SIG no apoio à tomada de decisão gerencial', 'B'),
-(10, 'Redes de computadores',                   'Fácil',   'Protocolo DNS na resolução de nomes do portal BeeTech', 'C'),
-(11, 'Engenharia de software',                  'Médio',   'Entregas incrementais e iterativas no app React Native', 'B'),
-(12, 'Algoritmos',                              'Difícil', 'Complexidade assintótica O(n) em busca sequencial de flora', 'C'),
-(13, 'Arquitetura de computadores',             'Difícil', 'Função da memória cache na redução de latência da CPU', 'B'),
+(10, 'Redes de computadores',                   'Fácil',   'Protocolo DNS na resolução de nomes do portal BeeTech', 'D'),
+(11, 'Engenharia de software',                  'Médio',   'Entregas incrementais e iterativas no app React Native', 'C'),
+(12, 'Algoritmos',                              'Difícil', 'Complexidade assintótica O(n) em busca sequencial de flora', 'A'),
+(13, 'Arquitetura de computadores',             'Difícil', 'Função da memória cache na redução de latência da CPU', 'E'),
 (14, 'Ética, tecnologia e sociedade',           'Fácil',   'Revisão humana crítica de conteúdos gerados por IA', 'B'),
-(15, 'Gestão estratégica organizacional',       'Difícil', 'Perspectivas clássicas do Balanced Scorecard (BSC)', 'B');
+(15, 'Gestão estratégica organizacional',       'Difícil', 'Perspectivas clássicas do Balanced Scorecard (BSC)', 'C');
 
 -- ============================================================================
 -- 3. GERAÇÃO REALISTA DAS 675 RESPOSTAS (15 ALUNOS x 15 QUESTÕES x 3 RODADAS)
